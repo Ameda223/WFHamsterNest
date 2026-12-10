@@ -1,13 +1,13 @@
 {
   "version": "0.5.0",
-  "data_version": 5,
+  "data_version": 6,
   "release_url": "https://github.com/Ameda223/WFHamsterNest/releases/latest",
   "base_url": "https://raw.githubusercontent.com/Ameda223/WFHamsterNest/main/",
   "files": [
     {
       "src": "luascripts/relic_data.lua",
       "dest": "luascripts/relic_data.lua",
-      "sha256": "1b9130ee47bfe860521704fe8927f51a899842dcb5029bbfcce245c6b99c9dc0"
+      "sha256": "3b85323a78566c81647391c80413cf90f30a122c9de0cad3b2df4818044cacbf"
     },
     {
       "src": "luascripts/relic_utils.lua",
